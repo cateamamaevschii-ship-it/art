@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Official portfolio of Mihail Laur, Japanese visual artist and photographer. Reexamining human existence through nature and wildlife.">
+    <title>MIHAIL LAUR — Photographer & Visual Artist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Shippori+Mincho:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="lang-en">
+
+    <!-- Fixed/Sticky Navigation Header (Disappears on scroll down, appears on scroll up) -->
+    <header class="main-header" id="mainHeader">
+        <nav class="nav-container">
+            <div class="lang-switch">
+                <span class="lang-option active" data-lang="en">EN</span>
+                <span class="lang-separator">|</span>
+                <span class="lang-option" data-lang="ru">RU</span>
+                <span class="lang-separator">|</span>
+                <span class="lang-option" data-lang="ro">RO</span>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+            <div class="nav-links" id="navLinks">
+                <a href="#works" class="nav-link" id="navWorks">
+                    <span class="en-text">WORKS</span>
+                    <span class="ru-text">РАБОТЫ</span>
+                    <span class="ro-text">LUCRĂRI</span>
+                </a>
+                <a href="#about" class="nav-link" id="navAbout">
+                    <span class="en-text">ABOUT</span>
+                    <span class="ru-text">ОБ АВТОРЕ</span>
+                    <span class="ro-text">DESPRE</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- SECTION 1: HERO SECTION -->
+    <section id="home" class="hero-section">
+        <div class="hero-video-container">
+            <video autoplay loop muted playsinline id="heroVideo" class="hero-video">
+                <source src="assets/generate_a_video_as_you_zoom_i.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="hero-content">
+            <div class="hero-intro">
+                <p class="lang-text en-text">Reexamining human existence through nature and wildlife.<br>Media expression centered on photography.</p>
+                <p class="lang-text ru-text">Переосмысление человеческого существования через призму природы и дикой фауны.<br>Визуальный язык, сосредоточенный на фотографии.</p>
+                <p class="lang-text ro-text">Reevaluarea existenței umane prin natură și viața sălbatică.<br>Expresie artistică centrată pe fotografie.</p>
+            </div>
+            <div class="hero-title-container">
+                <h1 class="artist-name logo-text">MIHAIL<br class="mobile-break"> LAUR</h1>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: WORKS SECTION -->
+    <section id="works" class="works-section">
+        <div class="works-container">
+            
+            <!-- Sidebar Filters -->
+            <aside class="works-sidebar">
+                <div class="filter-group category-filters">
+                    <button class="filter-btn" data-filter="artwork">
+                        <span class="en-text">Art Work</span>
+                        <span class="ru-text">Арт-работы</span>
+                        <span class="ro-text">Lucrări de artă</span>
+                    </button>
+                    <button class="filter-btn" data-filter="exhibition">
+                        <span class="en-text">Exhibition</span>
+                        <span class="ru-text">Выставки</span>
+                        <span class="ro-text">Expoziții</span>
+                    </button>
+                    <button class="filter-btn" data-filter="book">
+                        <span class="en-text">Book</span>
+                        <span class="ru-text">Книги</span>
+                        <span class="ro-text">Cărți</span>
+                    </button>
+                </div>
+                
+                <div class="filter-group year-filters">
+                    <button class="filter-year-btn" data-year="2026">2026</button>
+                    <button class="filter-year-btn" data-year="2025">2025</button>
+                    <button class="filter-year-btn" data-year="2024">2024</button>
+                    <button class="filter-year-btn" data-year="2023">2023</button>
+                    <button class="filter-year-btn" data-year="2022">2022</button>
+                    <button class="filter-year-btn" data-year="2021">2021</button>
+                    <button class="filter-year-btn" data-year="2020">2020</button>
+                    <button class="filter-year-btn" data-year="2019">2019</button>
+                </div>
+
+                <!-- Clear All Button (Only appears when a filter is chosen) -->
+                <button class="clear-all-btn hidden" id="clearAllBtn">
+                    <span class="en-text">Clear All</span>
+                    <span class="ru-text">Очистить все</span>
+                    <span class="ro-text">Șterge tot</span>
+                </button>
+            </aside>
+
+            <!-- Flat Grid Content (flows horizontally row-by-row into CSS Grid) -->
+            <main class="works-grid-wrapper">
+                <div class="works-grid">
+                    
+                    <!-- ROW 1 -->
+                    
+                    <!-- Item 1: Echoes from the soil (Art Work 2025) -->
+                    <article class="grid-item portrait" data-category="artwork" data-year="2025">
+                        <div class="image-box">
+                            <img src="assets/images/echoes_soil_art.png" alt="Echoes from the Soil - Art Work by Mihail Laur" loading="lazy">
+                        </div>
+                        <div class="item-details">
+                            <h3 class="item-title en-text">Echoes from the Soil</h3>
+                            <h3 class="item-title ru-text">Отголоски земли</h3>
+                            <h3 class="item-title ro-text">Ecouri din pământ</h3>
+                            <span class="item-meta">Art Work 2025</span>
+                        </div>
+                    </article>
+
+                    <!-- Item 2: Echoes from the soil (Exhibition 2025) -->
+                    <article class="grid-item landscape" data-category="exhibition" data-year="2025">
+                        <div class="image-box">
+                            <img src="assets/images/echoes_soil_exh.png" alt="Echoes from the Soil - Exhibition by Mihail Laur" loading="lazy">
+                        </div>
+                        <div class="item-details">
+                            <h3 class="item-title en-text">Echoes from the Soil</h3>
+                            <h3 class="item-title ru-text">Отголоски земли</h3>
+                            <h3 class="item-title ro-text">Ecouri din pământ</h3>
+                            <span class="item-meta">Exhibition 2025</span>
+                        </div>
+                    </article>
+
+                    <!-- Item 3: HIMIZU (Art Work 2024) -->
+                    <article class="grid-item landscape" data-category="artwork" data-year="2024">
+                        <div class="image-box">
+                            <img src="assets/images/fuhimi_art.png" alt="HIMIZU - Art Work by Mihail Laur" loading="lazy">
+                        </div>
+                        <div class="item-details">
+                            <h3 class="item-title en-text">HIMIZU</h3>
+                            <h3 class="item-title ru-text">Химидзу</h3>
+                            <h3 class="item-title ro-text">HIMIZU</h3>
+                            <span class="item-meta">Art Work 2024</span>
+                        </div>
+                    </article>
+
+                    <!-- ROW 2 -->
+
+                    <!-- Item 4: WONDER Mt.FUJI (Exhibition 2024) -->
+                    <article class="grid-item portrait" data-category="exhibition" data-year="2024">
+                        <div class="image-box">
+                            <img src="assets/images/wonder_mt_fuji.png" alt="WONDER Mt.FUJI - Exhibition by Mihail Laur" loading="lazy">
+                        </div>
+                        <div class="item-details">
+                            <h3 class="item-title en-text">WONDER Mt.FUJI</h3>
+                            <h3 class="item-title ru-text">WONDER Mt.FUJI</h3>
+                            <h3 class="item-title ro-text">WONDER Mt.FUJI</h3>
+                            <span class="item-meta">Exhibition 2024</span>
+                        </div>
+                    </article>
+
+                    <!-- Item 5: HINOME (Exhibition 2024) -->
+                    <article class="grid-item landscape" data-category="exhibition" data-year="2024">
+                        <div class="image-box">
+                            <img src="assets/images/nichinichi_exh.png" alt="HINOME - Exhibition by Mihail Laur" loading="lazy">
+                        </div>
+                        <div class="item-details">
+                            <h3 class="item-title en-text">HINOME</h3>
+                            <h3 class="item-title ru-text">Хиноме</h3>
+                            <h3 class="item-title ro-text">HINOME</h3>
+                            <span class="item-meta">Exhibition 2024</span>
+                        </div>
+                    </article>
+
+                    <!-- Item 6: SO-REN (Art Work 2023) -->
+                    <article class="grid-item portrait" data-category="artwork" data-year="2023">
+                        <div class="image-box">
+                            <img src="assets/images/soren_art.png" alt="SO-REN - Art Work by Mihail Laur" loading="lazy">
+                        </div>
+                        <div class="item-details">
+                            <h3 class="item-title en-text">SO-REN</h3>
+                            <h3 class="item-title ru-text">SO-REN</h3>
+                            <h3 class="item-title ro-text">SO-REN</h3>
+                            <span class="item-meta">Art Work 2023</span>
+                        </div>
+                    </article>
+
+                    <!-- ROW 3 -->
+
+                    <!-- Item 7: 10/10 Celebration (Exhibition 2025) -->
+                    <article class="grid-item landscape" data-category="exhibition" data-year="2025">
+                        <div class="image-box">
+                            <img src="assets/images/celebration_10_10.png" alt="10/10 Celebration of Contemporary Japanese Female Photographers" loading="lazy">
+                        </div>
+                        <div class="item-details">
+                            <h3 class="item-title en-text">10/10 Celebration of Contemporary Japanese Female Photographers</h3>
+                            <h3 class="item-title ru-text">10/10 Фестиваль современной японской женской фотографии</h3>
+                            <h3 class="item-title ro-text">10/10 Celebrarea femeilor fotograf contemporane din Japonia</h3>
+                            <span class="item-meta">Exhibition 2025</span>
+                        </div>
+                    </article>
+
+                    <!-- Item 8: Negative Ecology (Exhibition 2025) -->
+                    <article class="grid-item landscape" data-category="exhibition" data-year="2025">
+                        <div class="image-box">
+                            <img src="assets/images/negative_ecology.png" alt="Negative Ecology - Exhibition by Mihail Laur" loading="lazy">
+                        </div>
+                        <div class="item-details">
+                            <h3 class="item-title en-text">Negative Ecology</h3>
+                            <h3 class="item-title ru-text">Негативная экология</h3>
+                            <h3 class="item-title ro-text">Ecologie negativă</h3>
+                            <span class="item-meta">Exhibition 2025</span>
+                        </div>
+                    </article>
+
+                    <!-- Item 9: The alchemists of the sensitive (Exhibition 2023) -->
+                    <article class="grid-item portrait" data-category="exhibition" data-year="2023">
+                        <div class="image-box">
+                            <img src="assets/images/wonder_mt_fuji.png" alt="The alchemists of the sensitive - Exhibition by Mihail Laur" loading="lazy">
+                        </div>
+                        <div class="item-details">
+                            <h3 class="item-title en-text">The alchemists of the sensitive</h3>
+                            <h3 class="item-title ru-text">Алхимики чувственного</h3>
+                            <h3 class="item-title ro-text">Alchimiștii sensibilului</h3>
+                            <span class="item-meta">Exhibition 2023</span>
+                        </div>
+                    </article>
+
+                    <!-- ROW 4 -->
+
+                    <!-- Item 10: Sympathetic Resonance (Exhibition 2019) -->
+                    <article class="grid-item landscape" data-category="exhibition" data-year="2019">
+                        <div class="image-box">
+                            <img src="assets/images/sympathetic_exh.png" alt="Sympathetic Resonance - Exhibition by Mihail Laur" loading="lazy">
+                        </div>
+                        <div class="item-details">
+                            <h3 class="item-title en-text">Sympathetic Resonance</h3>
+                            <h3 class="item-title ru-text">Симпатический резонанс</h3>
+                            <h3 class="item-title ro-text">Rezonanță simpatică</h3>
+                            <span class="item-meta">Exhibition 2019</span>
+                        </div>
+                    </article>
+
+                    <!-- Item 11: Brave New World (Exhibition 2023) -->
+                    <article class="grid-item landscape" data-category="exhibition" data-year="2023">
+                        <div class="image-box">
+                            <img src="assets/images/brave_new_world.png" alt="Brave New World - Exhibition by Mihail Laur" loading="lazy">
+                        </div>
+                        <div class="item-details">
+                            <h3 class="item-title en-text">Brave New World</h3>
+                            <h3 class="item-title ru-text">О дивный новый мир</h3>
+                            <h3 class="item-title ro-text">Minunata lume nouă</h3>
+                            <span class="item-meta">Exhibition 2023</span>
+                        </div>
+                    </article>
+
+                    <!-- Item 12: Sympathetic Resonance (Art Work 2019) -->
+                    <article class="grid-item portrait" data-category="artwork" data-year="2019">
+                        <div class="image-box">
+                            <img src="assets/images/sympathetic_resonance.png" alt="Sympathetic Resonance - Art Work by Mihail Laur" loading="lazy">
+                        </div>
+                        <div class="item-details">
+                            <h3 class="item-title en-text">Sympathetic Resonance</h3>
+                            <h3 class="item-title ru-text">Симпатический резонанс</h3>
+                            <h3 class="item-title ro-text">Rezonanță simpatică</h3>
+                            <span class="item-meta">Art Work 2019</span>
+                        </div>
+                    </article>
+
+                    <!-- ROW 5 -->
+
+                    <!-- Item 13: 1st PHOTO FESTIVAL TOKYO (Exhibition 2020) -->
+                    <article class="grid-item landscape" data-category="exhibition" data-year="2020">
+                        <div class="image-box">
+                            <img src="assets/images/tokyo_photo_festival.png" alt="1st PHOTO FESTIVAL TOKYO by Mihail Laur" loading="lazy">
+                        </div>
+                        <div class="item-details">
+                            <h3 class="item-title en-text">1st PHOTO FESTIVAL TOKYO</h3>
+                            <h3 class="item-title ru-text">1-й Токийский фотофестиваль</h3>
+                            <h3 class="item-title ro-text">Primul Festival de Fotografie de la Tokyo</h3>
+                            <span class="item-meta">Exhibition 2020</span>
+                        </div>
+                    </article>
+
+                </div>
+                
+                <!-- No Results Message -->
+                <div class="no-results-msg hidden">
+                    <p class="en-text">No works match the selected filters.</p>
+                    <p class="ru-text">Нет работ, соответствующих выбранным фильтрам.</p>
+                    <p class="ro-text">Nicio lucrare nu corespunde filtrelor selectate.</p>
+                </div>
+            </main>
+
+        </div>
+    </section>
+
+    <!-- SECTION 3: ABOUT SECTION -->
+    <section id="about" class="about-section section-hidden">
+        <div class="about-container">
+            
+            <!-- Row 1: About Biography -->
+            <div class="about-row">
+                <div class="about-header-col">
+                    <h2 class="about-row-heading en-text">ABOUT</h2>
+                    <h2 class="about-row-heading ru-text">ОБ АВТОРЕ</h2>
+                    <h2 class="about-row-heading ro-text">DESPRE</h2>
+                </div>
+                <div class="about-content-col">
+                    <h3 class="about-name">Mihail Laur</h3>
+                    <p class="about-subtitle">Visual Artist</p>
+                    
+                    <div class="about-desc-text en-text">
+                        Through the mirror of wildlife and nature, I observe the presence of human beings and their activities projected within them. The primary focus of my creative work is not merely the documentation of the beauty found in the natural world. Instead, I observe how human life, thought, and emotion are reflected in our interactions with other living beings, seeking to re-examine the structures of modern society and the essence of human existence through the fragments of these relationships. Rather than discussing environmental issues as distant, objective phenomena, my work is an attempt to focus on the "subtle connections" that lie hidden within our daily lives and are often overlooked.<br><br>
+                        In recent projects, I have developed works such as a series expressing the seamless relationship between daily life and wildlife management through film processing with domestic wastewater; an exploration of roadkill using daguerreotypes to capture life-sized images of animals killed in accidents; and projects that inherit the memories and history of the land using handmade Japanese paper (washi) embedded with local materials. My work has been exhibited at major international venues, including the KYOTOGRAPHIE International Photography Festival Main Program and the Rencontres d'Arles Associate Program.<br><br>
+                        To weave visual narratives of humans and nature, I pursue expression by selecting diverse methods—ranging from digital and film to experimental and historical printing techniques—depending on the underlying concept. These activities go beyond the mere documentation of tragedy; by bringing unconscious human behaviors and thought patterns to light, they continue to explore the possibility of finding a "new equilibrium" between humanity and the natural world.
+                    </div>
+                    
+                    <div class="about-desc-text ru-text">
+                        Через призму дикой природы я наблюдаю за присутствием человека и его деятельностью, отражающимися в ней. Основное внимание в моей творческой работе уделяется не просто документированию красоты естественного мира. Вместо этого я исследую то, как человеческая жизнь, мысли и эмоции отражаются в нашем взаимодействии с другими живыми существами, стремясь переосмыслить структуру современного общества и суть человеческого существования через фрагменты этих отношений. Вместо обсуждения экологических проблем как отдаленных, объективных явлений, моя работа представляет собой попытку сосредоточиться на «тонких связях», скрытых в нашей повседневной жизни и часто упускаемых из виду.<br><br>
+                        В недавних проектах я разработал такие работы, как серия, выражающая неразрывную связь между повседневной жизнью и управлением дикой природой посредством проявления фотопленки с использованием бытовых сточных вод; исследование сбитых на дорогах животных с помощью дагеротипов для получения изображений погибших в авариях зверей в натуральную величину; а также проекты, наследующие память и историю земли с использованием японской бумаги ручной работы (васи), в которую встроены местные материалы. Мои работы выставлялись на крупных международных площадках, включая главную программу Международного фестиваля фотографии KYOTOGRAPHIE и ассоциированную программу Rencontres d'Arles.<br><br>
+                        Чтобы сплести визуальные повествования о человеке и природе, я выбираю различные методы — от цифровой и пленочной фотографии до экспериментальных и исторических техник печати — в зависимости от лежащей в основе концепции. Эта деятельность выходит за рамки простого документирования трагедии; выявляя неосознанные человеческие поступки и паттерны мышления, она продолжает исследовать возможность поиска «нового равновесия» между человечеством и миром природы.
+                    </div>
+                    
+                    <div class="about-desc-text ro-text">
+                        Prin oglinda naturii și a vieții sălbatice, observ prezența ființelor umane și a activităților lor proiectate în interiorul acesteia. Obiectivul principal al muncii mele creative nu este simpla documentare a frumuseții din lumea naturală. În schimb, observ modul în care viața, gândirea și emoția umană se reflectă în interacțiunile noastre cu alte ființe vii, căutând să reevaluez structurile societății moderne și esența existenței umane prin fragmentele acestor relații. În loc să discut problemele de mediu ca pe niște fenomene îndepărtate, obiective, munca mea este o încercare de a mă concentra pe „conexiunile subtile” care se află ascunse în viața noastră de zi cu zi și care sunt adesea trecute cu vederea.<br><br>
+                        În proiecte recente, am dezvoltat lucrări precum o serie care exprimă relația strânsă dintre viața de zi cu zi și gestionarea faunei sălbatice prin procesarea filmului cu ape uzate menajere; o explorare a animalelor ucise pe șosele folosind dagherotipuri pentru a surprinde imagini în mărime naturală ale animalelor moarte în accidente; și proiecte care moștenesc memoriile și istoria pământului folosind hârtie japoneză realizată manual (washi) în care sunt încorporate materiale locale. Lucrările mele au fost expuse în cadrul unor evenimente internaționale majore, inclusiv în Programul Principal al Festivalului Internațional de Fotografie KYOTOGRAPHIE și în Programul Asociat al Rencontres d'Arles.<br><br>
+                        Pentru a țese narațiuni vizuale despre oameni și natură, urmăresc exprimarea prin selectarea unor metode diverse — de la digital și film până la tehnici de imprimare experimentale și istorice — în funcție de conceptul de bază. Aceste activități merg dincolo de simpla documentare a tragediei; aducând la lumină comportamentele umane inconștiente și tiparele de gândire, ele continuă să exploreze posibilitatea de a găsi un „nou echilibru” între umanitate și lumea naturală.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Row 2: Awards -->
+            <div class="about-row">
+                <div class="about-header-col">
+                    <h2 class="about-row-heading en-text">AWARDS</h2>
+                    <h2 class="about-row-heading ru-text">НАГРАДЫ</h2>
+                    <h2 class="about-row-heading ro-text">PREMII</h2>
+                </div>
+                <div class="about-content-col">
+                    <div class="about-list">
+                        
+                        <!-- Award 1 -->
+                        <div class="about-list-item">
+                            <div class="item-col-year">2024</div>
+                            <div class="item-col-detail en-text">KYOTOGRAPHIE International Portfolio Review Ruinart Japan Award</div>
+                            <div class="item-col-detail ru-text">Премия Ruinart Japan Award на Международном портфолио-ревью KYOTOGRAPHIE</div>
+                            <div class="item-col-detail ro-text">Premiul Ruinart Japan în cadrul Evaluării Internaționale de Portofoliu KYOTOGRAPHIE</div>
+                        </div>
+
+                        <!-- Award 2 -->
+                        <div class="about-list-item">
+                            <div class="item-col-year">2021</div>
+                            <div class="item-col-detail en-text">KYOTOGRAPHIE KG＋SELECT / GrandPrix "Negative Ecology"</div>
+                            <div class="item-col-detail ru-text">Гран-при KYOTOGRAPHIE KG＋SELECT за проект «Негативная экология»</div>
+                            <div class="item-col-detail ro-text">Marele Premiu KYOTOGRAPHIE KG＋SELECT pentru „Ecologie negativă”</div>
+                        </div>
+
+                        <!-- Award 3 -->
+                        <div class="about-list-item">
+                            <div class="item-col-year">2019</div>
+                            <div class="item-col-detail en-text">CANON New Cosmos of Photography / OutstandingPerformanceAward "Sympathetic Resonance"</div>
+                            <div class="item-col-detail ru-text">Приз за выдающиеся достижения на конкурсе CANON New Cosmos of Photography за проект «Симпатический резонанс»</div>
+                            <div class="item-col-detail ro-text">Premiul pentru Performanță Deosebită CANON New Cosmos of Photography pentru „Rezonanță simpatică”</div>
+                        </div>
+
+                        <!-- Award 4 -->
+                        <div class="about-list-item">
+                            <div class="item-col-year"></div>
+                            <div class="item-col-detail en-text">7th International MarianneBrandt Award / Finalist</div>
+                            <div class="item-col-detail ru-text">Финалист 7-й Международной премии имени Марианны Брандт</div>
+                            <div class="item-col-detail ro-text">Finalist al celei de-a 7-a ediții a Premiului Internațional Marianne Brandt</div>
+                        </div>
+
+                        <!-- Award 5 -->
+                        <div class="about-list-item">
+                            <div class="item-col-year"></div>
+                            <div class="item-col-detail en-text">KYOTOGRAPHIE International Portfolio Review Award / Finalist</div>
+                            <div class="item-col-detail ru-text">Финалист Международного портфолио-ревью KYOTOGRAPHIE</div>
+                            <div class="item-col-detail ro-text">Finalist în cadrul Evaluării Internaționale de Portofoliu KYOTOGRAPHIE</div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Row 3: Solo Exhibitions -->
+            <!-- Row 3: Solo Exhibitions -->
+            <div class="about-row">
+                <div class="about-header-col">
+                    <h2 class="about-row-heading en-text">SOLO EXHIBITIONS</h2>
+                    <h2 class="about-row-heading ru-text">ПЕРСОНАЛЬНЫЕ ВЫСТАВКИ</h2>
+                    <h2 class="about-row-heading ro-text">EXPOZIȚII PERSONALE</h2>
+                </div>
+                <div class="about-content-col">
+                    <div class="about-list">
+                        
+                        <!-- Solo 1 -->
+                        <div class="about-list-item">
+                            <div class="item-col-year">2025</div>
+                            <div class="item-col-detail en-text">Echoes from the Soil</div>
+                            <div class="item-col-detail ru-text">Отголоски земли</div>
+                            <div class="item-col-detail ro-text">Ecouri din pământ</div>
+                            <div class="item-col-venue">KYOTOGRAPHIE / Times</div>
+                            <div class="item-col-city en-text">Kyoto, Japan</div>
+                            <div class="item-col-city ru-text">Киото, Япония</div>
+                            <div class="item-col-city ro-text">Kyoto, Japonia</div>
+                        </div>
+
+                        <!-- Solo 2 -->
+                        <div class="about-list-item">
+                            <div class="item-col-year">2024</div>
+                            <div class="item-col-detail en-text">HINOME</div>
+                            <div class="item-col-detail ru-text">Хиноме</div>
+                            <div class="item-col-detail ro-text">HINOME</div>
+                            <div class="item-col-venue">Live Art Gallery</div>
+                            <div class="item-col-city en-text">Tokyo, Japan</div>
+                            <div class="item-col-city ru-text">Токио, Япония</div>
+                            <div class="item-col-city ro-text">Tokyo, Japonia</div>
+                        </div>
+
+                        <!-- Solo 3 -->
+                        <div class="about-list-item">
+                            <div class="item-col-year">2023</div>
+                            <div class="item-col-detail en-text">Brave New World</div>
+                            <div class="item-col-detail ru-text">О дивный новый мир</div>
+                            <div class="item-col-detail ro-text">Minunata lume nouă</div>
+                            <div class="item-col-venue">Tojokaikan photo lab</div>
+                            <div class="item-col-city en-text">Tokyo, Japan</div>
+                            <div class="item-col-city ru-text">Токио, Япония</div>
+                            <div class="item-col-city ro-text">Tokyo, Japonia</div>
+                        </div>
+
+                        <!-- Solo 4 -->
+                        <div class="about-list-item">
+                            <div class="item-col-year"></div>
+                            <div class="item-col-detail en-text">SO-REN:Enshrouding</div>
+                            <div class="item-col-detail ru-text">Со-Рэн: Покров</div>
+                            <div class="item-col-detail ro-text">SO-REN: Învăluire</div>
+                            <div class="item-col-venue">229GALLERY</div>
+                            <div class="item-col-city en-text">Tokyo, Japan</div>
+                            <div class="item-col-city ru-text">Токио, Япония</div>
+                            <div class="item-col-city ro-text">Tokyo, Japonia</div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Row 4: Group Exhibitions -->
+            <div class="about-row">
+                <div class="about-header-col">
+                    <h2 class="about-row-heading en-text">GROUP EXHIBITIONS</h2>
+                    <h2 class="about-row-heading ru-text">ГРУППОВЫЕ ВЫСТАВКИ</h2>
+                    <h2 class="about-row-heading ro-text">EXPOZIȚII DE GRUP</h2>
+                </div>
+                <div class="about-content-col">
+                    <div class="about-list">
+                        
+                        <!-- Group 1 -->
+                        <div class="about-list-item">
+                            <div class="item-col-year">2026</div>
+                            <div class="item-col-detail en-text">Threshold: Images in Flux</div>
+                            <div class="item-col-detail ru-text">Threshold: Images in Flux</div>
+                            <div class="item-col-detail ro-text">Threshold: Images in Flux</div>
+                            <div class="item-col-venue">RPS KYOTO PAPEROLES</div>
+                            <div class="item-col-city en-text">Kyoto, Japan</div>
+                            <div class="item-col-city ru-text">Киото, Япония</div>
+                            <div class="item-col-city ro-text">Kyoto, Japonia</div>
+                        </div>
+
+                        <!-- Group 2 -->
+                        <div class="about-list-item">
+                            <div class="item-col-year">2024</div>
+                            <div class="item-col-detail en-text">Wonder Mt.FUJI</div>
+                            <div class="item-col-detail ru-text">Wonder Mt.FUJI</div>
+                            <div class="item-col-detail ro-text">Wonder Mt.FUJI</div>
+                            <div class="item-col-venue">TOKYO PHOTOGRAPHIC ART MUSEUM</div>
+                            <div class="item-col-city en-text">Tokyo, Japan</div>
+                            <div class="item-col-city ru-text">Токио, Япония</div>
+                            <div class="item-col-city ro-text">Tokyo, Japonia</div>
+                        </div>
+
+                        <!-- Group 3 -->
+                        <div class="about-list-item">
+                            <div class="item-col-year"></div>
+                            <div class="item-col-detail en-text">TRANSCENDENCE</div>
+                            <div class="item-col-detail ru-text">Трансцендентность</div>
+                            <div class="item-col-detail ro-text">Transcedență</div>
+                            <div class="item-col-venue">Arles ASSOCIE 2024</div>
+                            <div class="item-col-city en-text">Arles, France</div>
+                            <div class="item-col-city ru-text">Арль, Франция</div>
+                            <div class="item-col-city ro-text">Arles, Franța</div>
+                        </div>
+
+                        <!-- Group 4 -->
+                        <div class="about-list-item">
+                            <div class="item-col-year">2023</div>
+                            <div class="item-col-detail en-text">CP Les Alchimistes du sensible</div>
+                            <div class="item-col-detail ru-text">CP Les Alchimistes du sensible</div>
+                            <div class="item-col-detail ro-text">CP Les Alchimistes du sensible</div>
+                            <div class="item-col-venue">Fisheye Gallery</div>
+                            <div class="item-col-city en-text">Paris, France</div>
+                            <div class="item-col-city ru-text">Париж, Франция</div>
+                            <div class="item-col-city ro-text">Paris, Franța</div>
+                        </div>
+
+                        <!-- Group 5 -->
+                        <div class="about-list-item">
+                            <div class="item-col-year">2022</div>
+                            <div class="item-col-detail en-text">10/10 Celebrating Contemporary Japanese Women Photographers</div>
+                            <div class="item-col-detail ru-text">10/10 Фестиваль современной японской женской фотографии</div>
+                            <div class="item-col-detail ro-text">10/10 Celebrarea femeilor fotograf contemporane din Japonia</div>
+                            <div class="item-col-venue">KYOTOGRAPHIE HOSOO Gallery Kyoto</div>
+                            <div class="item-col-city en-text">Kyoto, Japan</div>
+                            <div class="item-col-city ru-text">Киото, Япония</div>
+                            <div class="item-col-city ro-text">Kyoto, Japonia</div>
+                        </div>
+
+                        <!-- Group 6 -->
+                        <div class="about-list-item">
+                            <div class="item-col-year"></div>
+                            <div class="item-col-detail en-text">icon Contemporary photography II</div>
+                            <div class="item-col-detail ru-text">icon Современная фотография II</div>
+                            <div class="item-col-detail ro-text">icon Fotografie contemporană II</div>
+                            <div class="item-col-venue">AXIS Gallery</div>
+                            <div class="item-col-city en-text">Tokyo, Japan</div>
+                            <div class="item-col-city ru-text">Токио, Япония</div>
+                            <div class="item-col-city ro-text">Tokyo, Japonia</div>
+                        </div>
+
+                        <!-- Group 7 -->
+                        <div class="about-list-item">
+                            <div class="item-col-year">2021</div>
+                            <div class="item-col-detail en-text">KYOTOGRAPHIE KG＋SELECT</div>
+                            <div class="item-col-detail ru-text">KYOTOGRAPHIE KG＋SELECT</div>
+                            <div class="item-col-detail ro-text">KYOTOGRAPHIE KG＋SELECT</div>
+                            <div class="item-col-venue">Sanjo Ryogaemachi Building</div>
+                            <div class="item-col-city en-text">Kyoto, Japan</div>
+                            <div class="item-col-city ru-text">Киото, Япония</div>
+                            <div class="item-col-city ro-text">Kyoto, Japonia</div>
+                        </div>
+
+                        <!-- Group 8 -->
+                        <div class="about-list-item">
+                            <div class="item-col-year">2020</div>
+                            <div class="item-col-detail en-text">T3 PHOTO FESTIVAL TOKYO</div>
+                            <div class="item-col-detail ru-text">T3 Токийский фотофестиваль</div>
+                            <div class="item-col-detail ro-text">T3 PHOTO FESTIVAL TOKYO</div>
+                            <div class="item-col-venue"></div>
+                            <div class="item-col-city en-text">Tokyo, Japan</div>
+                            <div class="item-col-city ru-text">Токио, Япония</div>
+                            <div class="item-col-city ro-text">Tokyo, Japonia</div>
+                        </div>
+
+                        <!-- Group 9 -->
+                        <div class="about-list-item">
+                            <div class="item-col-year">2019</div>
+                            <div class="item-col-detail en-text">CANON New Cosmos of Photography Exhibition</div>
+                            <div class="item-col-detail ru-text">Выставка CANON New Cosmos of Photography</div>
+                            <div class="item-col-detail ro-text">Expoziția CANON New Cosmos of Photography</div>
+                            <div class="item-col-venue">Tokyo Photographic Art Museum</div>
+                            <div class="item-col-city en-text">Tokyo, Japan</div>
+                            <div class="item-col-city ru-text">Токио, Япония</div>
+                            <div class="item-col-city ro-text">Tokyo, Japonia</div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION 4: CONTACT SECTION -->
+    <section id="contact" class="contact-section section-hidden">
+        <div class="contact-container">
+            <h2 class="contact-heading en-text">Contact</h2>
+            <h2 class="contact-heading ru-text">Контакты</h2>
+            <h2 class="contact-heading ro-text">Contact</h2>
+            
+            <div class="contact-layout">
+                <div class="contact-description">
+                    <p class="en-text">
+                        For exhibition inquiries, image licensing, artwork acquisitions, or general collaborations, please fill out the form below. We will get back to you within 3 business days.
+                    </p>
+                    <p class="ru-text">
+                        По вопросам проведения выставок, лицензирования изображений, приобретения произведений искусства или сотрудничества, пожалуйста, заполните форму ниже. Мы ответим вам в течение 3 рабочих дней.
+                    </p>
+                    <p class="ro-text">
+                        Pentru întrebări legate de expoziții, licențierea imaginilor, achiziții de lucrări sau colaborări generale, vă rugăm să completați formularul de mai jos. Vă vom răspunde în termen de 3 zile lucrătoare.
+                    </p>
+                </div>
+                
+                <form id="contactForm" class="contact-form" action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name" class="en-text">Name</label>
+                        <label for="name" class="ru-text">Имя</label>
+                        <label for="name" class="ro-text">Nume</label>
+                        <input type="text" id="name" name="name" required placeholder="Name / Имя / Nume">
+                    </div>
+                    <div class="form-group">
+                        <label for="email" class="en-text">Email Address</label>
+                        <label for="email" class="ru-text">Электронная почта</label>
+                        <label for="email" class="ro-text">Adresă de email</label>
+                        <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message" class="en-text">Message</label>
+                        <label for="message" class="ru-text">Сообщение</label>
+                        <label for="message" class="ro-text">Mesaj</label>
+                        <textarea id="message" name="message" rows="6" required placeholder="Write your message here... / Ваше сообщение... / Scrieți mesajul dvs. aici..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">
+                        <span class="en-text">Send Message</span>
+                        <span class="ru-text">Отправить сообщение</span>
+                        <span class="ro-text">Trimite mesajul</span>
+                    </button>
+                    <div class="form-status hidden">
+                        <p class="success-message en-text">Thank you! Your message has been sent successfully.</p>
+                        <p class="success-message ru-text">Спасибо! Ваше сообщение было успешно отправлено.</p>
+                        <p class="success-message ro-text">Vă mulțumim! Mesajul dumneavoastră a fost trimis cu succes.</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: FOOTER -->
+    <footer class="main-footer">
+        <div class="footer-top">
+            <div class="footer-col footer-logo-col">
+                <a href="#home" class="footer-home-link">HOME</a>
+            </div>
+            <div class="footer-col">
+                <a href="#works" class="footer-link">WORKS</a>
+                <a href="#about" class="footer-link">ABOUT</a>
+                <a href="#contact" class="footer-link">CONTACT</a>
+            </div>
+            <div class="footer-col">
+                <a href="https://instagram.com/mihaillaur_" target="_blank" rel="noopener" class="footer-link">INSTAGRAM</a>
+            </div>
+            <div class="footer-col copyright-col">
+                <p>&copy; 2026 Mihail Laur</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-big-title-container">
+                <p class="footer-artist-name logo-text">MIHAIL<br class="mobile-break"> LAUR</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- LIGHTBOX MODAL FOR PORTFOLIO ITEMS -->
+    <div id="lightbox" class="lightbox-modal">
+        <span class="lightbox-close">&times;</span>
+        <button class="lightbox-prev" aria-label="Previous image">&#10216;</button>
+        <button class="lightbox-next" aria-label="Next image">&#10217;</button>
+        <div class="lightbox-content-box">
+            <img class="lightbox-img" src="" alt="">
+            <div class="lightbox-caption">
+                <h4 class="lightbox-title">Title</h4>
+                <p class="lightbox-meta">Meta Info</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
